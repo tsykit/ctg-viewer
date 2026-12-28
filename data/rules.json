@@ -1,0 +1,18 @@
+[
+{"v": "normal", "b": "normal", "L": [1, 2, 2, 3, 3, 3, 3, 4]},
+{"v": "normal", "b": "tachycardia", "L": [2, 2, 3, 3, 3, 4, 3, 4]},
+{"v": "normal", "b": "bradycardia", "L": [3, 3, 3, 4, 4, 4, 4, 4]},
+{"v": "normal", "b": "severe_brady", "L": [4, 4, 4, 4, 4, 4, 4, 4]},
+{"v": "decreased", "b": "normal", "L": [2, 3, 3, 4, 3, 4, 4, 5]},
+{"v": "decreased", "b": "tachycardia", "L": [3, 3, 4, 4, 4, 5, 4, 5]},
+{"v": "decreased", "b": "bradycardia", "L": [4, 4, 4, 5, 5, 5, 5, 5]},
+{"v": "decreased", "b": "severe_brady", "L": [5, 5, 5, 5, 5, 5, 5, 5]},
+{"v": "absent", "b": "normal", "L": [4, 5, 5, 5, 5, 5, 5, 5]},
+{"v": "increased", "b": "normal", "L": [2, 2, 3, 3, 3, 4, 3, 4]},
+{"v": "absent", "b": "tachycardia", "L": [4, 5, 5, 5, 5, 5, 5, 5]},
+{"v": "increased", "b": "tachycardia", "L": [2, 2, 3, 3, 3, 4, 3, 4]},
+{"v": "absent", "b": "bradycardia", "L": [4, 5, 5, 5, 5, 5, 5, 5]},
+{"v": "increased", "b": "bradycardia", "L": [2, 2, 3, 3, 3, 4, 3, 4]},
+{"v": "absent", "b": "severe_brady", "L": [4, 5, 5, 5, 5, 5, 5, 5]},
+{"v": "increased", "b": "severe_brady", "L": [2, 2, 3, 3, 3, 4, 3, 4]}
+]
